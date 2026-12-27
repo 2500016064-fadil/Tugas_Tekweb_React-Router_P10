@@ -19,7 +19,7 @@ export default function Footer() {
           </div>
           <div>
             <h4>Proyek</h4>
-            <a href="https://github.com/2500016064-fadil/Tugas_Tekweb_P10" target="_blank" rel="noreferrer">Kode di GitHub</a>
+            <a href="https://github.com/2500016064-fadil/Tugas_Tekweb_React-Router_P10.git" target="_blank" rel="noreferrer">Kode di GitHub</a>
           </div>
         </div>
         <div className="footer-bottom">© {new Date().getFullYear()} BookShelf, Teknologi Web P10.</div>
