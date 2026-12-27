@@ -8,5 +8,5 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
-  base: '/Tugas_Tekweb_P10/',
+  base: '/Tugas_Tekweb_React-Router_P10/',
 })
